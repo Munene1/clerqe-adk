@@ -1,0 +1,376 @@
+{
+  "operations": [
+    {
+      "name": "health",
+      "method": "GET",
+      "path": "/health",
+      "body": false
+    },
+    {
+      "name": "get_openapi",
+      "method": "GET",
+      "path": "/openapi.json",
+      "body": false
+    },
+    {
+      "name": "list_agents",
+      "method": "GET",
+      "path": "/v1/agents",
+      "body": false
+    },
+    {
+      "name": "create_agent",
+      "method": "POST",
+      "path": "/v1/agents",
+      "body": true
+    },
+    {
+      "name": "get_agent",
+      "method": "GET",
+      "path": "/v1/agents/{id}",
+      "body": false
+    },
+    {
+      "name": "update_agent",
+      "method": "PATCH",
+      "path": "/v1/agents/{id}",
+      "body": true
+    },
+    {
+      "name": "publish_agent",
+      "method": "POST",
+      "path": "/v1/agents/{id}/publish",
+      "body": true
+    },
+    {
+      "name": "archive_agent",
+      "method": "POST",
+      "path": "/v1/agents/{id}/archive",
+      "body": false
+    },
+    {
+      "name": "list_agent_revisions",
+      "method": "GET",
+      "path": "/v1/agents/{id}/revisions",
+      "body": false
+    },
+    {
+      "name": "invoke_agent",
+      "method": "POST",
+      "path": "/v1/agents/{id}/invoke",
+      "body": true
+    },
+    {
+      "name": "agent_websocket",
+      "method": "GET",
+      "path": "/v1/agents/{id}/invoke",
+      "body": false
+    },
+    {
+      "name": "list_agent_invocations",
+      "method": "GET",
+      "path": "/v1/agents/{id}/invocations",
+      "body": false
+    },
+    {
+      "name": "get_invocation",
+      "method": "GET",
+      "path": "/v1/invocations/{id}",
+      "body": false
+    },
+    {
+      "name": "list_tools",
+      "method": "GET",
+      "path": "/v1/tools",
+      "body": false
+    },
+    {
+      "name": "create_tool",
+      "method": "POST",
+      "path": "/v1/tools",
+      "body": true
+    },
+    {
+      "name": "revoke_tool",
+      "method": "POST",
+      "path": "/v1/tools/{id}/revoke",
+      "body": false
+    },
+    {
+      "name": "list_connections",
+      "method": "GET",
+      "path": "/v1/connections",
+      "body": false
+    },
+    {
+      "name": "create_connection",
+      "method": "POST",
+      "path": "/v1/connections",
+      "body": true
+    },
+    {
+      "name": "get_connection",
+      "method": "GET",
+      "path": "/v1/connections/{id}",
+      "body": false
+    },
+    {
+      "name": "discover_connection",
+      "method": "POST",
+      "path": "/v1/connections/{id}/discover",
+      "body": false
+    },
+    {
+      "name": "revoke_connection",
+      "method": "POST",
+      "path": "/v1/connections/{id}/revoke",
+      "body": false
+    },
+    {
+      "name": "list_documents",
+      "method": "GET",
+      "path": "/v1/knowledge/documents",
+      "body": false
+    },
+    {
+      "name": "create_document",
+      "method": "POST",
+      "path": "/v1/knowledge/documents",
+      "body": true
+    },
+    {
+      "name": "get_document",
+      "method": "GET",
+      "path": "/v1/knowledge/documents/{id}",
+      "body": false
+    },
+    {
+      "name": "delete_document",
+      "method": "DELETE",
+      "path": "/v1/knowledge/documents/{id}",
+      "body": false
+    },
+    {
+      "name": "search_knowledge",
+      "method": "POST",
+      "path": "/v1/knowledge/search",
+      "body": true
+    },
+    {
+      "name": "audit_log",
+      "method": "GET",
+      "path": "/v1/audit",
+      "body": false
+    },
+    {
+      "name": "create_conversation",
+      "method": "POST",
+      "path": "/v1/conversations",
+      "body": true
+    },
+    {
+      "name": "get_conversation",
+      "method": "GET",
+      "path": "/v1/conversations/{id}",
+      "body": false
+    },
+    {
+      "name": "list_messages",
+      "method": "GET",
+      "path": "/v1/conversations/{id}/messages",
+      "body": false
+    },
+    {
+      "name": "send_message",
+      "method": "POST",
+      "path": "/v1/conversations/{id}/messages",
+      "body": true
+    },
+    {
+      "name": "stream_conversation",
+      "method": "POST",
+      "path": "/v1/conversations/{id}/stream",
+      "body": true
+    },
+    {
+      "name": "conversation_events",
+      "method": "GET",
+      "path": "/v1/conversations/{id}/events",
+      "body": false
+    },
+    {
+      "name": "interrupt_conversation",
+      "method": "POST",
+      "path": "/v1/conversations/{id}/interrupt",
+      "body": true
+    },
+    {
+      "name": "ready",
+      "method": "GET",
+      "path": "/ready",
+      "body": false
+    },
+    {
+      "name": "diagnostics",
+      "method": "GET",
+      "path": "/v1/diagnostics",
+      "body": false
+    },
+    {
+      "name": "create_workflow",
+      "method": "POST",
+      "path": "/v1/workflows",
+      "body": true
+    },
+    {
+      "name": "get_workflow",
+      "method": "GET",
+      "path": "/v1/workflows/{id}",
+      "body": false
+    },
+    {
+      "name": "start_run",
+      "method": "POST",
+      "path": "/v1/runs",
+      "body": true
+    },
+    {
+      "name": "get_run",
+      "method": "GET",
+      "path": "/v1/runs/{id}",
+      "body": false
+    },
+    {
+      "name": "signal_run",
+      "method": "POST",
+      "path": "/v1/runs/{id}/signals",
+      "body": true
+    },
+    {
+      "name": "cancel_run",
+      "method": "POST",
+      "path": "/v1/runs/{id}/cancel",
+      "body": true
+    },
+    {
+      "name": "decide_effect",
+      "method": "POST",
+      "path": "/v1/effects/{id}/decision",
+      "body": true
+    },
+    {
+      "name": "reconcile_effect",
+      "method": "POST",
+      "path": "/v1/effects/{id}/reconcile",
+      "body": true
+    },
+    {
+      "name": "grant_collaboration",
+      "method": "POST",
+      "path": "/v1/collaborations/grants",
+      "body": true
+    },
+    {
+      "name": "revoke_collaboration",
+      "method": "POST",
+      "path": "/v1/collaborations/grants/revoke",
+      "body": true
+    },
+    {
+      "name": "create_collaboration",
+      "method": "POST",
+      "path": "/v1/collaborations",
+      "body": true
+    },
+    {
+      "name": "get_collaboration",
+      "method": "GET",
+      "path": "/v1/collaborations/{id}",
+      "body": false
+    },
+    {
+      "name": "decide_collaboration",
+      "method": "POST",
+      "path": "/v1/collaborations/{id}/decision",
+      "body": true
+    },
+    {
+      "name": "report_collaboration",
+      "method": "POST",
+      "path": "/v1/collaborations/{id}/report",
+      "body": true
+    },
+    {
+      "name": "cancel_collaboration",
+      "method": "POST",
+      "path": "/v1/collaborations/{id}/cancel",
+      "body": true
+    },
+    {
+      "name": "get_ownership",
+      "method": "GET",
+      "path": "/v1/ownership/{id}",
+      "body": false
+    },
+    {
+      "name": "return_ownership",
+      "method": "POST",
+      "path": "/v1/ownership/{id}/return",
+      "body": true
+    },
+    {
+      "name": "reply_ownership",
+      "method": "POST",
+      "path": "/v1/ownership/{id}/reply",
+      "body": true
+    },
+    {
+      "name": "list_thread_messages",
+      "method": "GET",
+      "path": "/v1/threads/{id}/messages",
+      "body": false
+    },
+    {
+      "name": "post_thread_message",
+      "method": "POST",
+      "path": "/v1/threads/{id}/messages",
+      "body": true
+    },
+    {
+      "name": "list_model_connections",
+      "method": "GET",
+      "path": "/v1/model-connections",
+      "body": false
+    },
+    {
+      "name": "create_model_connection",
+      "method": "POST",
+      "path": "/v1/model-connections",
+      "body": true
+    },
+    {
+      "name": "get_model_connection",
+      "method": "GET",
+      "path": "/v1/model-connections/{id}",
+      "body": false
+    },
+    {
+      "name": "rotate_model_connection",
+      "method": "PATCH",
+      "path": "/v1/model-connections/{id}",
+      "body": true
+    },
+    {
+      "name": "revoke_model_connection",
+      "method": "DELETE",
+      "path": "/v1/model-connections/{id}",
+      "body": false
+    },
+    {
+      "name": "usage",
+      "method": "GET",
+      "path": "/v1/usage",
+      "body": false
+    }
+  ]
+}

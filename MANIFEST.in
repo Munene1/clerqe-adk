@@ -1,0 +1,4 @@
+include README.md LICENSE CHANGELOG.md API.md
+recursive-include examples *.py
+recursive-include tests *.py
+include contract.json
